@@ -1,0 +1,21 @@
+
+# Original Olist dataset files
+Dataset/Raw/
+
+# Temporary and log files
+*.tmp
+*.log
+
+# Power BI lock/temporary files
+*.pbix.lock
+~$*.pbix
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and environment files
+.vscode/
+.idea/
+.env
