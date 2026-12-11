@@ -240,7 +240,7 @@ SELECT
 
     COUNT(DISTINCT oi.order_id) AS total_orders,
 
-    SUM(oi.order_item_id) AS item_count,
+    COUNT(*) AS item_count,
 
     ROUND(SUM(oi.price), 2) AS total_revenue,
 
