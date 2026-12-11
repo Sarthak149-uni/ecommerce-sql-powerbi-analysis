@@ -51,31 +51,9 @@ ORDER BY record_occurrences;
 
 USE olist_ecommerce;
 
-TRUNCATE TABLE geolocation;
-
-
-
-LOAD DATA LOCAL INFILE
-'F:/DA Projects/Ecommerce_SQL_PowerBI_Analysis/Dataset/Raw/olist_geolocation_dataset.csv'
-
-INTO TABLE geolocation
-
-FIELDS TERMINATED BY ','
-ENCLOSED BY '"'
-
-LINES TERMINATED BY '\n'
-
-IGNORE 1 ROWS
-
-(
-    geolocation_zip_code_prefix,
-    geolocation_lat,
-    geolocation_lng,
-    geolocation_city,
-    geolocation_state
-);
-
-
+-- The following verification queries are read-only.
+-- Geolocation reload/import is intentionally kept out of this file.
+-- To reload data, use a separate, explicitly reviewed import script.
 USE olist_ecommerce;
 
 SELECT COUNT(*) AS total_geolocation_rows
