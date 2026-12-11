@@ -76,9 +76,9 @@ These are screenshot-observed values, not independently re-computed here. Rechec
 ```text
 ecommerce-sql-powerbi-analysis/
 ├── Dataset/
-│   └── README.md                 # Download instructions; raw CSVs are not committed
+│   └── README.md
 ├── Documentation/
-│   ├── README.md                 # Detailed project guide
+│   ├── README.md
 │   ├── LICENSE_DATASET_NOTE.md
 │   ├── PowerBI/
 │   │   └── README.md
@@ -100,7 +100,14 @@ ecommerce-sql-powerbi-analysis/
 │   ├── 02_Create_Tables.sql
 │   ├── 03_Verify_Tables_and_Relationships.sql
 │   ├── 04.1–04.5_Products_Import_and_Cleanup.sql
-│   ├── 05–19_Import_and_Load_Scripts.sql
+│   ├── 05_Category_Translation_Import.sql
+│   ├── 06_Sellers_Import.sql
+│   ├── 07_Geolocation_Import.sql
+│   ├── 08_Order_Items_Import.sql
+│   ├── 09_Orders_Import.sql
+│   ├── 10_Order_Payments_Import.sql
+│   ├── 11_Order_Reviews_Import.sql
+│   ├── 12–19_Import_*.sql
 │   ├── 20_Final_Database_Verification.sql
 │   ├── 20.1_Final_Database_Verification.sql
 │   ├── 21_SQL_Business_Analysis.sql
@@ -114,7 +121,7 @@ ecommerce-sql-powerbi-analysis/
 └── README.md
 ```
 
-The original Olist CSV files belong in the local `Dataset/Raw/` folder and are intentionally excluded from version control. See [Dataset setup](Dataset/README.md) before importing the data.
+The original Olist CSV files are downloaded separately and placed in the local `Dataset/Raw/` folder; they are not committed to this repository. See [Dataset setup](Dataset/README.md) before importing the data.
 
 ## Dataset
 
