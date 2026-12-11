@@ -6,6 +6,16 @@ An end-to-end independent data analytics portfolio project using the Brazilian E
 **Dataset:** Brazilian E-Commerce Public Dataset by Olist (Kaggle)  
 **Dashboard period shown:** September 2016–September 2018
 
+## Quick links
+
+- [Power BI report (.pbix)](PowerBI/Ecommerce_Sales_Analysis.pbix)
+- [PDF report](Results/Ecommerce_Sales_Analysis.pdf)
+- [SQL scripts](SQL/)
+- [Project documentation](Documentation/README.md)
+- [Dashboard screenshots](Screenshots/)
+- [Dataset download and setup](Dataset/README.md)
+- [Dataset licence and attribution](LICENSE_DATASET_NOTE.md)
+
 ## Project overview
 
 This project analyzes sales performance, product-category performance, customer geography and delivery outcomes. It follows this workflow:
@@ -64,36 +74,47 @@ These are screenshot-observed values, not independently re-computed here. Rechec
 ## Repository structure
 
 ```text
-Ecommerce_SQL_PowerBI_Analysis/
+ecommerce-sql-powerbi-analysis/
 ├── Dataset/
-│   └── Raw/                         # Local source CSVs; avoid committing raw data without checking licence
+│   └── README.md                 # Download instructions; raw CSVs are not committed
+├── Documentation/
+│   ├── README.md                 # Detailed project guide
+│   ├── LICENSE_DATASET_NOTE.md
+│   ├── PowerBI/
+│   │   └── README.md
+│   └── docs/
+│       ├── project_overview.md
+│       ├── data_dictionary.md
+│       ├── data_model_and_etl.md
+│       ├── sql_analysis.md
+│       ├── power_bi_guide.md
+│       ├── dashboard_insights.md
+│       └── limitations_and_recommendations.md
+├── LICENSE_DATASET_NOTE.md
+├── PowerBI/
+│   └── Ecommerce_Sales_Analysis.pbix
+├── Results/
+│   └── Ecommerce_Sales_Analysis.pdf
 ├── SQL/
 │   ├── 01_Create_Database.sql
 │   ├── 02_Create_Tables.sql
 │   ├── 03_Verify_Tables_and_Relationships.sql
-│   ├── 04_Import_Verification.sql
-│   └── (analysis queries and view definitions)
-├── PowerBI/
-│   ├── Ecommerce_Sales_Analysis.pbix
-│   └── README.md
-├── Documentation/
-│   ├── project_overview.md
-│   ├── data_dictionary.md
-│   ├── data_model_and_etl.md
-│   ├── sql_analysis.md
-│   ├── power_bi_guide.md
-│   ├── dashboard_insights.md
-│   └── limitations_and_recommendations.md
-├── Results/                         # Final PDF export
+│   ├── 04.1–04.5_Products_Import_and_Cleanup.sql
+│   ├── 05–19_Import_and_Load_Scripts.sql
+│   ├── 20_Final_Database_Verification.sql
+│   ├── 20.1_Final_Database_Verification.sql
+│   ├── 21_SQL_Business_Analysis.sql
+│   ├── 22_Seller_Performance_Analysis.sql
+│   └── 23_PowerBI_Views.sql
 ├── Screenshots/
 │   ├── executive_overview.png
 │   ├── product_category_analysis.png
 │   └── customer_delivery_analysis.png
-├── README.md
-└── LICENSE_DATASET_NOTE.md
+├── .gitignore
+└── README.md
 ```
 
-Adjust filenames to match the files actually present. Do not leave placeholder scripts in the repository as if they were completed.
+The original Olist CSV files belong in the local `Dataset/Raw/` folder and are intentionally excluded from version control. See [Dataset setup](Dataset/README.md) before importing the data.
 
 ## Dataset
 
